@@ -23,7 +23,7 @@ function InfoCard({ item }: { item: LocalInfoItem }) {
 
   return (
     <Link
-      href={`/info/${item.id}/`}
+      href="/blog/"
       className="group flex h-full flex-col justify-between rounded-2xl border border-amber-200/80 bg-white p-5 shadow-sm transition-all hover:-translate-y-0.5 hover:border-amber-300 hover:shadow-md sm:p-6"
     >
       <div>
