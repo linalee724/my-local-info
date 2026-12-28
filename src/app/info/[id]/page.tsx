@@ -82,12 +82,20 @@ export default async function LocalInfoDetailPage({
           >
             ← 목록으로 돌아가기
           </Link>
-          <Link
-            href="/"
-            className="text-sm font-bold text-orange-700 transition-opacity hover:opacity-80"
-          >
-            🏡 성남시 생활 정보
-          </Link>
+          <nav aria-label="주요 메뉴" className="flex items-center gap-2">
+            <Link
+              href="/"
+              className="text-sm font-bold text-orange-700 transition-opacity hover:opacity-80"
+            >
+              🏡 성남시 생활 정보
+            </Link>
+            <Link
+              href="/blog/"
+              className="rounded-full border border-amber-200 bg-white/85 px-3.5 py-1.5 text-sm font-semibold text-[#5a463c] transition-colors hover:bg-white"
+            >
+              블로그
+            </Link>
+          </nav>
         </div>
       </header>
 

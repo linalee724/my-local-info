@@ -89,9 +89,25 @@ export default function Home() {
       {/* 1. 상단 헤더 */}
       <header className="border-b border-amber-200/70 bg-gradient-to-br from-amber-50 via-orange-50 to-rose-50">
         <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14">
-          <p className="inline-flex items-center gap-1.5 rounded-full border border-orange-200 bg-white/80 px-3.5 py-1 text-xs font-semibold text-orange-700 shadow-xs">
-            🏡 우리 동네 생활 정보
-          </p>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="inline-flex items-center gap-1.5 rounded-full border border-orange-200 bg-white/80 px-3.5 py-1 text-xs font-semibold text-orange-700 shadow-xs">
+              🏡 우리 동네 생활 정보
+            </p>
+            <nav aria-label="주요 메뉴" className="flex items-center gap-2">
+              <Link
+                href="/"
+                className="rounded-full bg-orange-500 px-4 py-1.5 text-sm font-semibold text-white shadow-xs"
+              >
+                홈
+              </Link>
+              <Link
+                href="/blog/"
+                className="rounded-full border border-amber-200 bg-white/85 px-4 py-1.5 text-sm font-semibold text-[#5a463c] transition-colors hover:bg-white"
+              >
+                블로그
+              </Link>
+            </nav>
+          </div>
           <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#3b2f2a] sm:text-4xl">
             성남시 생활 정보
           </h1>
