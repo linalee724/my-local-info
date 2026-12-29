@@ -422,6 +422,17 @@
       "summary": "성남시 저소득 한부모가족 월 5만원(가구당) 냉난방비 지원(에너지바우처지원 대상세대 제외)",
       "description": "지원 내용: 지원대상: 성남시 거주 한부모가족지원사업 복지급여 대상자(에너지바우처 지원 대상 세대 제외) 지급시기: 7개월(1~3월, 7월, 8월, 11월, 12월) 지원내용: 월50,000원(가구당) 지급방법: 한부모가구주 계좌 입금 ※ 저소득 한부모가족 선정 시 당연 지급대상으로 별도 신청 불필요(기준일:해당 월 20일 저소득 한부모가족 자격유지자) 지급시기: 해당 월 말일\n\n신청 방법: 신청불필요\n\n문의: 성남시 여성가족과/031-729-2913 · 수정구 가정복지과/031-729-5253 · 중원구 가정복지과/031-729-6254 · 분당구 가정복지과/031-729-8066",
       "sourceUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114236&bnefType=all&svcId=378000000182"
+    },
+    {
+      "id": 105100000001,
+      "name": "근로·자녀장려금",
+      "category": "혜택",
+      "startDate": "2026-12-29",
+      "endDate": "상시",
+      "location": "관할 세무서",
+      "target": "소득과 재산 요건을 충족하는 근로·사업·종교인 소득이 있는 가구",
+      "summary": "소득과 재산이 적은 근로소득자에게 근로장려금을, 자녀가 있을 경우 자녀장려금 지급",
+      "link": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=556551&bnefType=all&svcId=105100000001"
     }
   ]
 }
