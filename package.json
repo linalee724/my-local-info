@@ -9,7 +9,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch-data": "node scripts/fetch-public-data.mjs"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.20",
